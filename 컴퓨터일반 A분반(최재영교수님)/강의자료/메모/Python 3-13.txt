@@ -1,0 +1,38 @@
+Python
+
+
+1. 컴파일러 
+사람이 이해하는언어(고급언어,High Level)를 기계(기계언어,Low level)가 이해하는 언어로 바꾸는 장치
+위 행위를 컴파일이라고 부른다 
+
+2. 인터프리터 언어 : 파이썬 프로그래머는 자신이 작성한 명령문의 결과를 즉시 볼 수 있기 때문에 초보 프로그래머한테는 아주 바람직하다
+
+3. 라이브러리 : 함수또는 클래스의 집합,모듈
+
+4. 아나콘다 : 파이썬을 제외한 프로그램을 모아둔것
+
+5. 가상환경(Virtual Environment) : 프로젝트마다 독립된 작업 공간을 만드는 것
+-python
+-tensorflow
+-sklearn
+
+6. IDE (Integrated Development Environment) 통합개발환경 :코딩에 필요한 모든 도구를 한 곳에 모아놓은 프로그램
+  spiedr-초급,중급
+  Jupyter notebook-초급,중급
+
+VS code/Pycharm/vs studio-고급
+
+-Editor
+-compiler
+-debuger
+-실행 tool
+
+7. math.sin(아래 글자에서 .이란 접근지정연산자란 것이다) 파이썬에서 .은 math라는 라이브러리안에 sin을 쓰겠다 라는 뜻이다 (math라는 함수라이브러리 안에있는걸 꺼내쓴다)
+
+8. 문자 : character=char
+   문자열 : string=str
+
+9. 대화형 모드 : 콘솔에서 문장을 한 줄식 입력하여 실행
+  스크립트 모드 : 파일을 만들어서 코드를 파일에 저장해서 한 번에 실행하는 방식
+
+10.
